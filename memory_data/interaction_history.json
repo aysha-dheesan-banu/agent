@@ -1,0 +1,2008 @@
+[
+  {
+    "query": "tell me what is gemini 3.0",
+    "answer": "[Mock Response to: tell me what is gemini 3.0...]",
+    "memory_influences": [],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 6,
+        "completion_tokens": 9,
+        "total_tokens": 15
+      },
+      "contexts_used": 0,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:26:00.291177",
+    "interaction_id": "67b5943a6e2e"
+  },
+  {
+    "query": "What is the capital of France?",
+    "answer": "[Using 7 context items] [Mock Response to: What is the capital of France?...]",
+    "memory_influences": [
+      {
+        "memory_id": "doc_20251227235548_1",
+        "content_preview": "The capital of France is Paris.",
+        "memory_type": "vector",
+        "similarity_score": 0.8790109157562256,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.879"
+      },
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.06835336238145828,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.068"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.25915467739105225,
+        "importance_score": 0.7,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.510 (sim=0.26, imp=0.70, conf=0.70)"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": -0.020223107188940048,
+        "importance_score": 0.6499357463012616,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.365 (sim=-0.02, imp=0.65, conf=0.80)"
+      },
+      {
+        "memory_id": "web_2667",
+        "content_preview": "Learn facts about France and see where France is located with a map. Explore the France population, the culture, geography of France, and other relevant facts.",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_9650",
+        "content_preview": "Feb 16, 2025 \u00b7 The capital of France is Paris.There is no such thing as \"the capital of Spain and France\"; they are two separate countries. The capital of Spain is Madrid, and the capital of France is Paris.",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_3261",
+        "content_preview": "Paris, France's capital, was captured on June 14, and France officially signed an armistice with Germany on June 22.",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 178,
+        "completion_tokens": 13,
+        "total_tokens": 19
+      },
+      "contexts_used": 7,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:55:49.862826",
+    "interaction_id": "ab11ecc87914"
+  },
+  {
+    "query": "Tell me about geography.",
+    "answer": "[Using 11 context items] [Mock Response to: Tell me about geography....]",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251227235549_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Facts About France | Map, Population & Capital - Study.com\nContent: Learn facts about France and see where France is located with a map. Explore the France population, the culture, geography of France, and other relevant fac",
+        "memory_type": "vector",
+        "similarity_score": 0.2778935432434082,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.278"
+      },
+      {
+        "memory_id": "doc_20251227235548_1",
+        "content_preview": "The capital of France is Paris.",
+        "memory_type": "vector",
+        "similarity_score": 0.1753716766834259,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.175"
+      },
+      {
+        "memory_id": "web_20251227235549_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: What is the capital of France? - Answers\nContent: Feb 16, 2025 \u00b7 The capital of France is Paris.There is no such thing as \"the capital of Spain and France\"; they are two separate countries. The capital of Spain is Madrid, an",
+        "memory_type": "vector",
+        "similarity_score": 0.15850305557250977,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.159"
+      },
+      {
+        "memory_id": "web_20251227235549_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Free France Formation, Army & Timeline - Study.com\nContent: Paris, France's capital, was captured on June 14, and France officially signed an armistice with Germany on June 22.\nSource: https://study.com/academy/lesson/free-f",
+        "memory_type": "vector",
+        "similarity_score": 0.12829160690307617,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.128"
+      },
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.05414537340402603,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.054"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.6359261274337769,
+        "importance_score": 0.75,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.713 (sim=0.64, imp=0.75, conf=0.70)"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.06767731159925461,
+        "importance_score": 0.6999357463012617,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.424 (sim=0.07, imp=0.70, conf=0.80)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.20670732855796814,
+        "importance_score": 0.5,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.423 (sim=0.21, imp=0.50, conf=0.70)"
+      },
+      {
+        "memory_id": "web_4555",
+        "content_preview": "\u4e00\u3001Say\u548cTell\u7684\u7528\u6cd5 \u6211\u4eec\u5148\u5c06say\u3001tell\u3001speak\u3001talk\u8fd9\u56db\u4e2a\u8bcd\u5206\u6210\u4e24\u7ec4\uff0c\u5206\u522b\u4e3a\uff1a \u7b2c\u2460\u7ec4\uff1asay & tell\uff0c\u8fd9\u4e24\u4e2a\u8bcd\u4e4b\u540e\u53ef\u4ee5\u8868\u793a\u8c08\u8bdd\u7684 \u201c\u7ec6\u8282\u201d\u3002 \u7b2c\u2461\u7ec4\uff1aspeak & talk\uff0c\u4e0d\u80fd\u8868\u793a\u8c08\u8bdd\u7684\u201c\u7ec6\u8282\u201d\u3002 \u800c\u201c\u7ec6\u8282\u201d\u662f\u4ec0\u4e48\u610f\u601d \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_8814",
+        "content_preview": "Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_9598",
+        "content_preview": "Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c\u5c31\u53ea\u9700\u8981 \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 307,
+        "completion_tokens": 11,
+        "total_tokens": 15
+      },
+      "contexts_used": 11,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:55:51.351349",
+    "interaction_id": "5724a97ef061"
+  },
+  {
+    "query": "What is machine learning?",
+    "answer": "[Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251227235549_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Free France Formation, Army & Timeline - Study.com\nContent: Paris, France's capital, was captured on June 14, and France officially signed an armistice with Germany on June 22.\nSource: https://study.com/academy/lesson/free-f",
+        "memory_type": "vector",
+        "similarity_score": 0.13161754608154297,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.132"
+      },
+      {
+        "memory_id": "doc_20251227235548_1",
+        "content_preview": "The capital of France is Paris.",
+        "memory_type": "vector",
+        "similarity_score": 0.0806792601943016,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.081"
+      },
+      {
+        "memory_id": "web_20251227235550_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.0687360018491745,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.069"
+      },
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.058313075453042984,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.058"
+      },
+      {
+        "memory_id": "web_20251227235549_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: What is the capital of France? - Answers\nContent: Feb 16, 2025 \u00b7 The capital of France is Paris.There is no such thing as \"the capital of Spain and France\"; they are two separate countries. The capital of Spain is Madrid, an",
+        "memory_type": "vector",
+        "similarity_score": 0.051605578511953354,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.052"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.03331506624817848,
+        "importance_score": 0.7499357463012617,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.422 (sim=0.03, imp=0.75, conf=0.80)"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": -0.008158662356436253,
+        "importance_score": 0.8,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.406 (sim=-0.01, imp=0.80, conf=0.70)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.07559940963983536,
+        "importance_score": 0.55,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.373 (sim=0.08, imp=0.55, conf=0.70)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.04083722084760666,
+        "importance_score": 0.5,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.340 (sim=0.04, imp=0.50, conf=0.70)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 233,
+        "completion_tokens": 24,
+        "total_tokens": 28
+      },
+      "contexts_used": 9,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:55:51.595546",
+    "interaction_id": "fe02dec18c0b"
+  },
+  {
+    "query": "This is important information.",
+    "answer": "[Using 10 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251227235551_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell sb sth \u548ctell sb about sth\u6709\u5565\u533a\u522b? - \u77e5\u4e4e\nContent: Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c\u5c31\u53ea\u9700\u8981 \u2026\nSource: https://www.zhihu.com/question/642",
+        "memory_type": "vector",
+        "similarity_score": 0.21590878069400787,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.216"
+      },
+      {
+        "memory_id": "web_20251227235550_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.19840875267982483,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.198"
+      },
+      {
+        "memory_id": "web_20251227235550_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u3001say\u3001talk\u3001speak \u7684\u533a\u522b\u548c\u7528\u6cd5\uff1f - \u77e5\u4e4e\nContent: \u4e00\u3001Say\u548cTell\u7684\u7528\u6cd5 \u6211\u4eec\u5148\u5c06say\u3001tell\u3001speak\u3001talk\u8fd9\u56db\u4e2a\u8bcd\u5206\u6210\u4e24\u7ec4\uff0c\u5206\u522b\u4e3a\uff1a \u7b2c\u2460\u7ec4\uff1asay & tell\uff0c\u8fd9\u4e24\u4e2a\u8bcd\u4e4b\u540e\u53ef\u4ee5\u8868\u793a\u8c08\u8bdd\u7684 \u201c\u7ec6\u8282\u201d\u3002 \u7b2c\u2461\u7ec4\uff1aspeak & talk\uff0c\u4e0d\u80fd\u8868\u793a\u8c08\u8bdd\u7684\u201c\u7ec6\u8282\u201d\u3002 \u800c\u201c\u7ec6\u8282\u201d\u662f\u4ec0\u4e48\u610f\u601d \u2026\nSource: https://www.zhihu.com/question/54315011",
+        "memory_type": "vector",
+        "similarity_score": 0.1447601020336151,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.145"
+      },
+      {
+        "memory_id": "web_20251227235549_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Facts About France | Map, Population & Capital - Study.com\nContent: Learn facts about France and see where France is located with a map. Explore the France population, the culture, geography of France, and other relevant fac",
+        "memory_type": "vector",
+        "similarity_score": 0.06788364797830582,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.068"
+      },
+      {
+        "memory_id": "web_20251227235549_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: What is the capital of France? - Answers\nContent: Feb 16, 2025 \u00b7 The capital of France is Paris.There is no such thing as \"the capital of Spain and France\"; they are two separate countries. The capital of Spain is Madrid, an",
+        "memory_type": "vector",
+        "similarity_score": 0.06481561064720154,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.065"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.2113877534866333,
+        "importance_score": 1.0,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.586 (sim=0.21, imp=1.00, conf=0.80)"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.10948894917964935,
+        "importance_score": 0.9499357463012618,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.530 (sim=0.11, imp=0.95, conf=0.90)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1665256917476654,
+        "importance_score": 0.7500000000000001,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.488 (sim=0.17, imp=0.75, conf=0.80)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.17091450095176697,
+        "importance_score": 0.7000000000000001,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.475 (sim=0.17, imp=0.70, conf=0.80)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1925005316734314,
+        "importance_score": 0.65,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.471 (sim=0.19, imp=0.65, conf=0.80)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 339,
+        "completion_tokens": 24,
+        "total_tokens": 28
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:55:51.932794",
+    "interaction_id": "18e1ad3dcd72"
+  },
+  {
+    "query": "What is Gemini 3.0?",
+    "answer": "[Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251227235552_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Python programming\nTitle: Welcome to Python.org\nContent: The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international \u2026\nSource: https://",
+        "memory_type": "vector",
+        "similarity_score": 0.1324847936630249,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.132"
+      },
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.12934526801109314,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.129"
+      },
+      {
+        "memory_id": "web_20251227235550_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.12613794207572937,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.126"
+      },
+      {
+        "memory_id": "web_20251227235551_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell sb sth \u548ctell sb about sth\u6709\u5565\u533a\u522b? - \u77e5\u4e4e\nContent: Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c\u5c31\u53ea\u9700\u8981 \u2026\nSource: https://www.zhihu.com/question/642",
+        "memory_type": "vector",
+        "similarity_score": 0.10025748610496521,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.100"
+      },
+      {
+        "memory_id": "web_20251227235552_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Python programming\nTitle: Learn Python Programming\nContent: Python is one of the top programming languages in the world, widely used in fields such as AI, machine learning, data science, and web development. The simple and English-like syntax of Python makes it ",
+        "memory_type": "vector",
+        "similarity_score": 0.09330116957426071,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.093"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7930854558944702,
+        "importance_score": 0.9999999937584491,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.897 (sim=0.79, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.12035948038101196,
+        "importance_score": 0.9999999937527778,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.550 (sim=0.12, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.08906257897615433,
+        "importance_score": 0.9499999940652489,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.520 (sim=0.09, imp=0.95, conf=0.90)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.05156056955456734,
+        "importance_score": 0.999999993752662,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.516 (sim=0.05, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": -0.026605995371937752,
+        "importance_score": 0.99999999375,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.477 (sim=-0.03, imp=1.00, conf=0.90)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 295,
+        "completion_tokens": 28,
+        "total_tokens": 32
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:56:47.027196",
+    "interaction_id": "5b771410cf82"
+  },
+  {
+    "query": "Tell me about Gemini 3.0",
+    "answer": "[Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.",
+    "memory_influences": [
+      {
+        "memory_id": "doc_20251227235647_11",
+        "content_preview": "Gemini 3.0 would be the next generation with enhanced reasoning capabilities.",
+        "memory_type": "vector",
+        "similarity_score": 0.6885765194892883,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.689"
+      },
+      {
+        "memory_id": "doc_20251227235647_10",
+        "content_preview": "Gemini is Google's most advanced AI model family, designed for multimodal understanding.",
+        "memory_type": "vector",
+        "similarity_score": 0.5527517795562744,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.553"
+      },
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.18660086393356323,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.187"
+      },
+      {
+        "memory_id": "web_20251227235550_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.14105072617530823,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.141"
+      },
+      {
+        "memory_id": "web_20251227235551_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell sb sth \u548ctell sb about sth\u6709\u5565\u533a\u522b? - \u77e5\u4e4e\nContent: Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c\u5c31\u53ea\u9700\u8981 \u2026\nSource: https://www.zhihu.com/question/642",
+        "memory_type": "vector",
+        "similarity_score": 0.13298043608665466,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.133"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7694454193115234,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.885 (sim=0.77, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5b771410cf82",
+        "content_preview": "Q: What is Gemini 3.0?\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 5b771410cf82]\n[Timestamp: 2025-12-27T23:56:47.027196]\n[Mem",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7608606815338135,
+        "importance_score": 0.5,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.700 (sim=0.76, imp=0.50, conf=0.70)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.16710041463375092,
+        "importance_score": 1.0,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.574 (sim=0.17, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.09153518080711365,
+        "importance_score": 0.999999994065249,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.536 (sim=0.09, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.055582620203495026,
+        "importance_score": 1.0,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.518 (sim=0.06, imp=1.00, conf=0.90)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 259,
+        "completion_tokens": 28,
+        "total_tokens": 33
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:56:48.383146",
+    "interaction_id": "82c398b3a84e"
+  },
+  {
+    "query": "What will happen tomorrow?",
+    "answer": "[Using 13 context items] I cannot predict specific future events, but I can help you plan or discuss possibilities based on current trends and information.",
+    "memory_influences": [
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.22045332193374634,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.220"
+      },
+      {
+        "memory_id": "web_20251227235551_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell sb sth \u548ctell sb about sth\u6709\u5565\u533a\u522b? - \u77e5\u4e4e\nContent: Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c\u5c31\u53ea\u9700\u8981 \u2026\nSource: https://www.zhihu.com/question/642",
+        "memory_type": "vector",
+        "similarity_score": 0.1702554076910019,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.170"
+      },
+      {
+        "memory_id": "doc_20251227235647_11",
+        "content_preview": "Gemini 3.0 would be the next generation with enhanced reasoning capabilities.",
+        "memory_type": "vector",
+        "similarity_score": 0.1666933298110962,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.167"
+      },
+      {
+        "memory_id": "web_20251227235550_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.15140928328037262,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.151"
+      },
+      {
+        "memory_id": "web_20251227235549_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Free France Formation, Army & Timeline - Study.com\nContent: Paris, France's capital, was captured on June 14, and France officially signed an armistice with Germany on June 22.\nSource: https://study.com/academy/lesson/free-f",
+        "memory_type": "vector",
+        "similarity_score": 0.1458335518836975,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.146"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1746240109205246,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.587 (sim=0.17, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.13310307264328003,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.567 (sim=0.13, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1285608410835266,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.564 (sim=0.13, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.11983971297740936,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.560 (sim=0.12, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.04847223311662674,
+        "importance_score": 1.0,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.514 (sim=0.05, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "web_3649",
+        "content_preview": "\"Tomorrow Horoscope\" helps you to assess the nature of events happening tomorrow, today itself. One of the major advantages is that you become aware of the good and bad results coming forward in \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_4269",
+        "content_preview": "Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_1210",
+        "content_preview": "Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 367,
+        "completion_tokens": 25,
+        "total_tokens": 29
+      },
+      "contexts_used": 13,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-27T23:56:49.810257",
+    "interaction_id": "2de9edb930ed"
+  },
+  {
+    "query": "What is the capital of France?",
+    "answer": "[Using 10 context items] [Mock Response to: What is the capital of France?...]",
+    "memory_influences": [
+      {
+        "memory_id": "doc_20251228000240_15",
+        "content_preview": "The capital of France is Paris.",
+        "memory_type": "vector",
+        "similarity_score": 0.8790109157562256,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.879"
+      },
+      {
+        "memory_id": "doc_20251227235548_1",
+        "content_preview": "The capital of France is Paris.",
+        "memory_type": "vector",
+        "similarity_score": 0.8790109157562256,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.879"
+      },
+      {
+        "memory_id": "web_20251227235549_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Facts About France | Map, Population & Capital - Study.com\nContent: Learn facts about France and see where France is located with a map. Explore the France population, the culture, geography of France, and other relevant fac",
+        "memory_type": "vector",
+        "similarity_score": 0.5395730137825012,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.540"
+      },
+      {
+        "memory_id": "web_20251227235549_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Free France Formation, Army & Timeline - Study.com\nContent: Paris, France's capital, was captured on June 14, and France officially signed an armistice with Germany on June 22.\nSource: https://study.com/academy/lesson/free-f",
+        "memory_type": "vector",
+        "similarity_score": 0.5273007750511169,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.527"
+      },
+      {
+        "memory_id": "web_20251227235549_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: What is the capital of France? - Answers\nContent: Feb 16, 2025 \u00b7 The capital of France is Paris.There is no such thing as \"the capital of Spain and France\"; they are two separate countries. The capital of Spain is Madrid, an",
+        "memory_type": "vector",
+        "similarity_score": 0.4995890259742737,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.500"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.5164182186126709,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.758 (sim=0.52, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.25915467739105225,
+        "importance_score": 1.0,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.620 (sim=0.26, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.07950232177972794,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.540 (sim=0.08, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.028848394751548767,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.514 (sim=0.03, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "exp_20251228000241_9",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.25915467739105225,
+        "importance_score": 0.7,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.510 (sim=0.26, imp=0.70, conf=0.70)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 13,
+        "total_tokens": 19
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:02:41.616413",
+    "interaction_id": "202d09030576"
+  },
+  {
+    "query": "Tell me about geography.",
+    "answer": "[Using 13 context items] [Mock Response to: Tell me about geography....]",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251227235550_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.44473254680633545,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.445"
+      },
+      {
+        "memory_id": "web_20251227235550_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u3001say\u3001talk\u3001speak \u7684\u533a\u522b\u548c\u7528\u6cd5\uff1f - \u77e5\u4e4e\nContent: \u4e00\u3001Say\u548cTell\u7684\u7528\u6cd5 \u6211\u4eec\u5148\u5c06say\u3001tell\u3001speak\u3001talk\u8fd9\u56db\u4e2a\u8bcd\u5206\u6210\u4e24\u7ec4\uff0c\u5206\u522b\u4e3a\uff1a \u7b2c\u2460\u7ec4\uff1asay & tell\uff0c\u8fd9\u4e24\u4e2a\u8bcd\u4e4b\u540e\u53ef\u4ee5\u8868\u793a\u8c08\u8bdd\u7684 \u201c\u7ec6\u8282\u201d\u3002 \u7b2c\u2461\u7ec4\uff1aspeak & talk\uff0c\u4e0d\u80fd\u8868\u793a\u8c08\u8bdd\u7684\u201c\u7ec6\u8282\u201d\u3002 \u800c\u201c\u7ec6\u8282\u201d\u662f\u4ec0\u4e48\u610f\u601d \u2026\nSource: https://www.zhihu.com/question/54315011",
+        "memory_type": "vector",
+        "similarity_score": 0.3886435031890869,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.389"
+      },
+      {
+        "memory_id": "web_20251227235551_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell sb sth \u548ctell sb about sth\u6709\u5565\u533a\u522b? - \u77e5\u4e4e\nContent: Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c\u5c31\u53ea\u9700\u8981 \u2026\nSource: https://www.zhihu.com/question/642",
+        "memory_type": "vector",
+        "similarity_score": 0.3817443251609802,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.382"
+      },
+      {
+        "memory_id": "web_20251227235549_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What is the capital of France?\nTitle: Facts About France | Map, Population & Capital - Study.com\nContent: Learn facts about France and see where France is located with a map. Explore the France population, the culture, geography of France, and other relevant fac",
+        "memory_type": "vector",
+        "similarity_score": 0.2778935432434082,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.278"
+      },
+      {
+        "memory_id": "doc_20251227235548_1",
+        "content_preview": "The capital of France is Paris.",
+        "memory_type": "vector",
+        "similarity_score": 0.1753716766834259,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.175"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.6359261274337769,
+        "importance_score": 1.0,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.808 (sim=0.64, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.4947942793369293,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.747 (sim=0.49, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "exp_20251228000241_9",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.6359261274337769,
+        "importance_score": 0.75,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.713 (sim=0.64, imp=0.75, conf=0.70)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.20670732855796814,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.603 (sim=0.21, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.12883421778678894,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.564 (sim=0.13, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "web_3d08a75a",
+        "content_preview": "\u4e00\u3001Say\u548cTell\u7684\u7528\u6cd5 \u6211\u4eec\u5148\u5c06say\u3001tell\u3001speak\u3001talk\u8fd9\u56db\u4e2a\u8bcd\u5206\u6210\u4e24\u7ec4\uff0c\u5206\u522b\u4e3a\uff1a \u7b2c\u2460\u7ec4\uff1asay & tell\uff0c\u8fd9\u4e24\u4e2a\u8bcd\u4e4b\u540e\u53ef\u4ee5\u8868\u793a\u8c08\u8bdd\u7684 \u201c\u7ec6\u8282\u201d\u3002 \u7b2c\u2461 \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_47aafefd",
+        "content_preview": "Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      },
+      {
+        "memory_id": "web_cc99e3a3",
+        "content_preview": "Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58 \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.9,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Web search: DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 333,
+        "completion_tokens": 11,
+        "total_tokens": 15
+      },
+      "contexts_used": 13,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:02:44.112900",
+    "interaction_id": "c4b392da45a2"
+  },
+  {
+    "query": "What is machine learning?",
+    "answer": "[Using 10 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.",
+    "memory_influences": [
+      {
+        "memory_id": "doc_20251227235647_10",
+        "content_preview": "Gemini is Google's most advanced AI model family, designed for multimodal understanding.",
+        "memory_type": "vector",
+        "similarity_score": 0.31689149141311646,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.317"
+      },
+      {
+        "memory_id": "web_20251227235552_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Python programming\nTitle: Learn Python Programming\nContent: Python is one of the top programming languages in the world, widely used in fields such as AI, machine learning, data science, and web development. The simple and English-like syntax of Python makes it ",
+        "memory_type": "vector",
+        "similarity_score": 0.28915518522262573,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.289"
+      },
+      {
+        "memory_id": "web_20251227235649_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow's Horoscope: Real-Time Predictions for Your Sign\nContent: Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.\nSource:",
+        "memory_type": "vector",
+        "similarity_score": 0.1997217833995819,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.200"
+      },
+      {
+        "memory_id": "web_20251227235649_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope - Astrology Predictions For Sunday ... - AstroSage\nContent: \"Tomorrow Horoscope\" helps you to assess the nature of events happening tomorrow, today itself. One of the major advantages is that you become aware ",
+        "memory_type": "vector",
+        "similarity_score": 0.15998965501785278,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.160"
+      },
+      {
+        "memory_id": "web_20251227235552_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Python programming\nTitle: Welcome to Python.org\nContent: The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international \u2026\nSource: https://",
+        "memory_type": "vector",
+        "similarity_score": 0.15921196341514587,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.159"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.6402705907821655,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.820 (sim=0.64, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.07559940963983536,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.538 (sim=0.08, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.04083722084760666,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.520 (sim=0.04, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.03331506624817848,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.517 (sim=0.03, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": -0.008158662356436253,
+        "importance_score": 1.0,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.486 (sim=-0.01, imp=1.00, conf=0.90)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 334,
+        "completion_tokens": 24,
+        "total_tokens": 28
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:02:44.672117",
+    "interaction_id": "1237d05b673c"
+  },
+  {
+    "query": "This is important information.",
+    "answer": "[Using 10 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251228000242_2",
+        "content_preview": "[Web Information - 2025-12-28]\nQuery: Tell me about geography.\nTitle: tell sb sth \u548ctell sb about sth\u6709\u5565\u533a\u522b? - \u77e5\u4e4e\nContent: Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58 \u2026\nSource: https://www.zhihu.com/question/642798755",
+        "memory_type": "vector",
+        "similarity_score": 0.24675384163856506,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.247"
+      },
+      {
+        "memory_id": "web_20251227235551_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell sb sth \u548ctell sb about sth\u6709\u5565\u533a\u522b? - \u77e5\u4e4e\nContent: Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c\u5c31\u53ea\u9700\u8981 \u2026\nSource: https://www.zhihu.com/question/642",
+        "memory_type": "vector",
+        "similarity_score": 0.21590878069400787,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.216"
+      },
+      {
+        "memory_id": "web_20251228000242_1",
+        "content_preview": "[Web Information - 2025-12-28]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.20789556205272675,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.208"
+      },
+      {
+        "memory_id": "web_20251227235550_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: Tell me about geography.\nTitle: tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd - \u767e\u5ea6\u77e5\u9053\nContent: Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09\u4eba\u79f0\u5355 \u2026\nSource: https://zhidao.baidu.com/question/466872650082720245.html",
+        "memory_type": "vector",
+        "similarity_score": 0.19840875267982483,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.198"
+      },
+      {
+        "memory_id": "web_20251227235649_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow's Horoscope: Real-Time Predictions for Your Sign\nContent: Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.\nSource:",
+        "memory_type": "vector",
+        "similarity_score": 0.18688085675239563,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.187"
+      },
+      {
+        "memory_id": "exp_20251227235548_1",
+        "content_preview": "Geography questions are common and should be answered accurately.",
+        "memory_type": "synaptic",
+        "similarity_score": 0.2113877534866333,
+        "importance_score": 1.0,
+        "confidence_score": 0.9999999999999999,
+        "contribution_reason": "Composite score: 0.606 (sim=0.21, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1925005316734314,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.596 (sim=0.19, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.17091450095176697,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.585 (sim=0.17, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1665256917476654,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.583 (sim=0.17, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.10948894917964935,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.555 (sim=0.11, imp=1.00, conf=1.00)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 302,
+        "completion_tokens": 24,
+        "total_tokens": 28
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:02:45.467862",
+    "interaction_id": "5baac137201a"
+  },
+  {
+    "query": "What is Gemini 3.0?",
+    "answer": "Based on available information: Gemini 3.0 would be the next generation with enhanced reasoning capabilities....",
+    "memory_influences": [
+      {
+        "memory_id": "doc_20251227235647_11",
+        "content_preview": "Gemini 3.0 would be the next generation with enhanced reasoning capabilities.",
+        "memory_type": "vector",
+        "similarity_score": 0.6983693838119507,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.698"
+      },
+      {
+        "memory_id": "doc_20251227235647_10",
+        "content_preview": "Gemini is Google's most advanced AI model family, designed for multimodal understanding.",
+        "memory_type": "vector",
+        "similarity_score": 0.5429010391235352,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.543"
+      },
+      {
+        "memory_id": "web_20251227235649_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow's Horoscope: Real-Time Predictions for Your Sign\nContent: Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.\nSource:",
+        "memory_type": "vector",
+        "similarity_score": 0.3076089918613434,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.308"
+      },
+      {
+        "memory_id": "web_20251227235649_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.\nSource: https://astrotalk.com/horosco",
+        "memory_type": "vector",
+        "similarity_score": 0.2526889741420746,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.253"
+      },
+      {
+        "memory_id": "web_20251227235649_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope - Astrology Predictions For Sunday ... - AstroSage\nContent: \"Tomorrow Horoscope\" helps you to assess the nature of events happening tomorrow, today itself. One of the major advantages is that you become aware ",
+        "memory_type": "vector",
+        "similarity_score": 0.2405274361371994,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.241"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7930854558944702,
+        "importance_score": 0.9999999720112268,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.896 (sim=0.79, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5b771410cf82",
+        "content_preview": "Q: What is Gemini 3.0?\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 5b771410cf82]\n[Timestamp: 2025-12-27T23:56:47.027196]\n[Mem",
+        "memory_type": "synaptic",
+        "similarity_score": 0.8002270460128784,
+        "importance_score": 0.6999420631418056,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.790 (sim=0.80, imp=0.70, conf=0.80)"
+      },
+      {
+        "memory_id": "82c398b3a84e",
+        "content_preview": "Q: Tell me about Gemini 3.0\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 82c398b3a84e]\n[Timestamp: 2025-12-27T23:56:48.383146]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7079182863235474,
+        "importance_score": 0.6499462014736227,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.729 (sim=0.71, imp=0.65, conf=0.80)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.12035948038101196,
+        "importance_score": 0.9999999719931713,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.560 (sim=0.12, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.08906257897615433,
+        "importance_score": 0.9999999719878472,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.544 (sim=0.09, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "web_dbd10471",
+        "content_preview": "Nov 24, 2024 \u00b7 Scarlet\u3001Crimson \u548c Carmine \u90fd\u662f\u7ea2\u8272\u7cfb\u7684\u989c\u8272\uff0c\u4f46\u5b83\u4eec\u5728\u8272\u8c03\u548c\u9971\u548c\u5ea6\u4e0a\u6709\u6240\u4e0d\u540c\uff1a \u2022 Scarlet\uff1a \u2022 \u901a\u5e38\u6307\u7684\u662f\u4e00\u79cd\u9c9c\u8273\u7684\u7ea2\u8272\uff0c\u63a5\u8fd1\u4e8e\u8840\u7ea2\u8272\u6216\u7329\u7ea2\u8272\u3002\u5b83\u662f\u4e00\u79cd\u975e\u5e38\u660e\u4eae\u4e14\u9971\u548c\u5ea6\u9ad8\u7684\u7ea2 \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_8562254f",
+        "content_preview": "Feb 27, 2025 \u00b7 Sinds gisteren kan ik via mijn outlook geen mail meer verzenden, ontvangen wel. Dus wil ik eens gaan kijken op de site naar mijn mailbox. Log me in bij Scarlet die stuurt me door naar \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_81e23ade",
+        "content_preview": "Dec 20, 2024 \u00b7 Nu gaat Scarlet e-mail onder de vleugels van Proximus. De transitie info die mij toegezonden werd is allesbehalve duidelijk omdat de oorspronkelijke accounts, net zoals ze bij \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 463,
+        "completion_tokens": 15,
+        "total_tokens": 19
+      },
+      "contexts_used": 13,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:11:11.371012",
+    "interaction_id": "2b11fddd56a5"
+  },
+  {
+    "query": "Tell me about Gemini 3.0",
+    "answer": "Based on available information: [Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Scarlet e-mail wordt Proximus? | Proximus Forum\nContent: Dec 20, 2024 \u00b7 Nu gaat Scarlet e-mail onder de vleugels van Proximus. ...",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251228001110_2",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Scarlet e-mail wordt Proximus? | Proximus Forum\nContent: Dec 20, 2024 \u00b7 Nu gaat Scarlet e-mail onder de vleugels van Proximus. De transitie info die mij toegezonden werd is allesbehalve duidelijk omdat de oorspronkelijke accoun",
+        "memory_type": "vector",
+        "similarity_score": 0.739685595035553,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.740"
+      },
+      {
+        "memory_id": "web_20251228001110_0",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Scarlet\uff0ccrimson\uff0ccarmine\u4e09\u79cd\u7ea2\u989c\u8272\u6709\u4ec0\u4e48\u533a\u522b\uff1f - \u77e5\u4e4e\nContent: Nov 24, 2024 \u00b7 Scarlet\u3001Crimson \u548c Carmine \u90fd\u662f\u7ea2\u8272\u7cfb\u7684\u989c\u8272\uff0c\u4f46\u5b83\u4eec\u5728\u8272\u8c03\u548c\u9971\u548c\u5ea6\u4e0a\u6709\u6240\u4e0d\u540c\uff1a \u2022 Scarlet\uff1a \u2022 \u901a\u5e38\u6307\u7684\u662f\u4e00\u79cd\u9c9c\u8273\u7684\u7ea2\u8272\uff0c\u63a5\u8fd1\u4e8e\u8840\u7ea2\u8272\u6216\u7329\u7ea2\u8272\u3002\u5b83\u662f\u4e00\u79cd\u975e\u5e38\u660e\u4eae\u4e14\u9971\u548c\u5ea6\u9ad8\u7684\u7ea2 \u2026\nURL: https://www.zhihu.com/question/5041702123\nRetrieved",
+        "memory_type": "vector",
+        "similarity_score": 0.7258926630020142,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.726"
+      },
+      {
+        "memory_id": "doc_20251228001111_25",
+        "content_preview": "Gemini 3.0 would be the next generation with enhanced reasoning capabilities.",
+        "memory_type": "vector",
+        "similarity_score": 0.6885765194892883,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.689"
+      },
+      {
+        "memory_id": "doc_20251227235647_11",
+        "content_preview": "Gemini 3.0 would be the next generation with enhanced reasoning capabilities.",
+        "memory_type": "vector",
+        "similarity_score": 0.6885765194892883,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.689"
+      },
+      {
+        "memory_id": "web_20251228001110_1",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Geen mailbox meer sinds overgang Scarlet naar Proximus\nContent: Feb 27, 2025 \u00b7 Sinds gisteren kan ik via mijn outlook geen mail meer verzenden, ontvangen wel. Dus wil ik eens gaan kijken op de site naar mijn mailbox. Log me in ",
+        "memory_type": "vector",
+        "similarity_score": 0.6513316631317139,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.651"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7694454193115234,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.885 (sim=0.77, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5b771410cf82",
+        "content_preview": "Q: What is Gemini 3.0?\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 5b771410cf82]\n[Timestamp: 2025-12-27T23:56:47.027196]\n[Mem",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7608606815338135,
+        "importance_score": 0.7499420631418057,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.785 (sim=0.76, imp=0.75, conf=0.80)"
+      },
+      {
+        "memory_id": "82c398b3a84e",
+        "content_preview": "Q: Tell me about Gemini 3.0\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 82c398b3a84e]\n[Timestamp: 2025-12-27T23:56:48.383146]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.6968334913253784,
+        "importance_score": 0.6999462014736227,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.738 (sim=0.70, imp=0.70, conf=0.80)"
+      },
+      {
+        "memory_id": "2b11fddd56a5",
+        "content_preview": "Q: What is Gemini 3.0?\n\nA: Based on available information: Gemini 3.0 would be the next generation with enhanced reasoning capabilities....\n\n[Interaction ID: 2b11fddd56a5]\n[Timestamp: 2025-12-28T00:11:11.371012]\n[Memories Used: 13]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.8208091259002686,
+        "importance_score": 0.5,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.730 (sim=0.82, imp=0.50, conf=0.70)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.16710041463375092,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.584 (sim=0.17, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "web_3d08a75a",
+        "content_preview": "\u4e00\u3001Say\u548cTell\u7684\u7528\u6cd5 \u6211\u4eec\u5148\u5c06say\u3001tell\u3001speak\u3001talk\u8fd9\u56db\u4e2a\u8bcd\u5206\u6210\u4e24\u7ec4\uff0c\u5206\u522b\u4e3a\uff1a \u7b2c\u2460\u7ec4\uff1asay & tell\uff0c\u8fd9\u4e24\u4e2a\u8bcd\u4e4b\u540e\u53ef\u4ee5\u8868\u793a\u8c08\u8bdd\u7684 \u201c\u7ec6\u8282\u201d\u3002 \u7b2c\u2461\u7ec4\uff1aspeak & talk\uff0c\u4e0d\u80fd\u8868\u793a\u8c08\u8bdd\u7684\u201c\u7ec6\u8282\u201d\u3002 \u800c\u201c\u7ec6 \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_47aafefd",
+        "content_preview": "Aug 23, 2023 \u00b7 tell\u7684\u8fc7\u53bb\u5f0f\u548c\u8fc7\u53bb\u5206\u8bcd\u90fd\u662ftold\u3002 \u8bfb\u97f3\uff1a\u82f1[tel]\uff0c\u7f8e[tel]\u3002 \u91ca\u4e49\uff1a vt.\u544a\u8bc9\uff0c\u8bf4\uff1b\u8fa8\u522b\uff1b\u5429\u5490\uff1b\u65ad\u5b9a\u3002 vi.\u8bb2\u8ff0\uff1b\u544a\u53d1\uff0c\u6cc4\u5bc6\uff1b\u8bc6\u522b\u3002 \u53d8\u5f62\uff1a\u8fc7\u53bb\u5f0ftold\uff0c\u8fc7\u53bb\u5206\u8bcdtold\uff0c\u73b0\u5728\u5206\u8bcdtelling\uff0c\u7b2c\u4e09 \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_cc99e3a3",
+        "content_preview": "Feb 3, 2024 \u00b7 tell sb sth\u4e2d\u7684tell\u66f4\u591a\u662f\u544a\u77e5\u7684\u610f\u601d\uff0c\u5c31\u662f\u544a\u8bc9\u522b\u4eba\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u7684\u5b58\u5728 tell sb about sth \u7684\u610f\u601d\u5305\u542b\u66f4\u591a\u4e00\u4e9b\uff0c\u9664\u4e86\u544a\u77e5\u6709\u8fd9\u4e48\u4e00\u4e2a\u4e8b\u60c5\u7684\u5b58\u5728\uff0c\u8fd8\u4f5c\u4e86\u4e00\u4e9b\u8bf4\u660e \u6bd4\u5982\uff1a tell me he is alive\uff0c \u2026",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 429,
+        "completion_tokens": 38,
+        "total_tokens": 43
+      },
+      "contexts_used": 13,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:11:13.984066",
+    "interaction_id": "4a2e1a4b592f"
+  },
+  {
+    "query": "What will happen tomorrow?",
+    "answer": "Based on the information I have: [Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horos...",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251227235649_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.\nSource: https://astrotalk.com/horosco",
+        "memory_type": "vector",
+        "similarity_score": 0.6073557138442993,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.607"
+      },
+      {
+        "memory_id": "web_20251227235649_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope - Astrology Predictions For Sunday ... - AstroSage\nContent: \"Tomorrow Horoscope\" helps you to assess the nature of events happening tomorrow, today itself. One of the major advantages is that you become aware ",
+        "memory_type": "vector",
+        "similarity_score": 0.5881121754646301,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.588"
+      },
+      {
+        "memory_id": "web_20251227235649_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow's Horoscope: Real-Time Predictions for Your Sign\nContent: Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.\nSource:",
+        "memory_type": "vector",
+        "similarity_score": 0.550511360168457,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.551"
+      },
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.22045332193374634,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.220"
+      },
+      {
+        "memory_id": "web_20251228001110_1",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Geen mailbox meer sinds overgang Scarlet naar Proximus\nContent: Feb 27, 2025 \u00b7 Sinds gisteren kan ik via mijn outlook geen mail meer verzenden, ontvangen wel. Dus wil ik eens gaan kijken op de site naar mijn mailbox. Log me in ",
+        "memory_type": "vector",
+        "similarity_score": 0.18244674801826477,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.182"
+      },
+      {
+        "memory_id": "2de9edb930ed",
+        "content_preview": "Q: What will happen tomorrow?\n\nA: [Using 13 context items] I cannot predict specific future events, but I can help you plan or discuss possibilities based on current trends and information.\n\n[Interaction ID: 2de9edb930ed]\n[Timestamp: 2025-12-27T23:56:49.810257]\n[Memories Used: 13]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.6293550729751587,
+        "importance_score": 0.4999587642271991,
+        "confidence_score": 0.7,
+        "contribution_reason": "Composite score: 0.635 (sim=0.63, imp=0.50, conf=0.70)"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1746240109205246,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.587 (sim=0.17, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.13310307264328003,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.567 (sim=0.13, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1285608410835266,
+        "importance_score": 0.9999999719987268,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.564 (sim=0.13, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.11983971297740936,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.560 (sim=0.12, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "web_31482cff",
+        "content_preview": "\"Tomorrow Horoscope\" helps you to assess the nature of events happening tomorrow, today itself. One of the major advantages is that you become aware of the good and bad results coming forward in your life tomorrow by evaluating the movement of the planetary constellations.",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_fe2a0c33",
+        "content_preview": "Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_b23f2b25",
+        "content_preview": "Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 496,
+        "completion_tokens": 31,
+        "total_tokens": 35
+      },
+      "contexts_used": 13,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:11:16.063258",
+    "interaction_id": "88d4ed524d13"
+  },
+  {
+    "query": "What is Gemini 3.0?",
+    "answer": "Based on available information: [Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Scarlet e-mail wordt Proximus? | Proximus Forum\nContent: Dec 20, 2024 \u00b7 Nu gaat Scarlet e-mail onder de vleugels van Proximus. ...",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251228001110_2",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Scarlet e-mail wordt Proximus? | Proximus Forum\nContent: Dec 20, 2024 \u00b7 Nu gaat Scarlet e-mail onder de vleugels van Proximus. De transitie info die mij toegezonden werd is allesbehalve duidelijk omdat de oorspronkelijke accoun",
+        "memory_type": "vector",
+        "similarity_score": 0.7681156992912292,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.768"
+      },
+      {
+        "memory_id": "web_20251228001110_0",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Scarlet\uff0ccrimson\uff0ccarmine\u4e09\u79cd\u7ea2\u989c\u8272\u6709\u4ec0\u4e48\u533a\u522b\uff1f - \u77e5\u4e4e\nContent: Nov 24, 2024 \u00b7 Scarlet\u3001Crimson \u548c Carmine \u90fd\u662f\u7ea2\u8272\u7cfb\u7684\u989c\u8272\uff0c\u4f46\u5b83\u4eec\u5728\u8272\u8c03\u548c\u9971\u548c\u5ea6\u4e0a\u6709\u6240\u4e0d\u540c\uff1a \u2022 Scarlet\uff1a \u2022 \u901a\u5e38\u6307\u7684\u662f\u4e00\u79cd\u9c9c\u8273\u7684\u7ea2\u8272\uff0c\u63a5\u8fd1\u4e8e\u8840\u7ea2\u8272\u6216\u7329\u7ea2\u8272\u3002\u5b83\u662f\u4e00\u79cd\u975e\u5e38\u660e\u4eae\u4e14\u9971\u548c\u5ea6\u9ad8\u7684\u7ea2 \u2026\nURL: https://www.zhihu.com/question/5041702123\nRetrieved",
+        "memory_type": "vector",
+        "similarity_score": 0.7676710486412048,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.768"
+      },
+      {
+        "memory_id": "doc_20251228001111_25",
+        "content_preview": "Gemini 3.0 would be the next generation with enhanced reasoning capabilities.",
+        "memory_type": "vector",
+        "similarity_score": 0.6983693838119507,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.698"
+      },
+      {
+        "memory_id": "doc_20251227235647_11",
+        "content_preview": "Gemini 3.0 would be the next generation with enhanced reasoning capabilities.",
+        "memory_type": "vector",
+        "similarity_score": 0.6983693838119507,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.698"
+      },
+      {
+        "memory_id": "web_20251228001110_1",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Geen mailbox meer sinds overgang Scarlet naar Proximus\nContent: Feb 27, 2025 \u00b7 Sinds gisteren kan ik via mijn outlook geen mail meer verzenden, ontvangen wel. Dus wil ik eens gaan kijken op de site naar mijn mailbox. Log me in ",
+        "memory_type": "vector",
+        "similarity_score": 0.6911479830741882,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.691"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7930854558944702,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.897 (sim=0.79, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5b771410cf82",
+        "content_preview": "Q: What is Gemini 3.0?\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 5b771410cf82]\n[Timestamp: 2025-12-27T23:56:47.027196]\n[Mem",
+        "memory_type": "synaptic",
+        "similarity_score": 0.8002270460128784,
+        "importance_score": 0.9499420631418057,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.875 (sim=0.80, imp=0.95, conf=0.90)"
+      },
+      {
+        "memory_id": "82c398b3a84e",
+        "content_preview": "Q: Tell me about Gemini 3.0\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 82c398b3a84e]\n[Timestamp: 2025-12-27T23:56:48.383146]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7079182863235474,
+        "importance_score": 0.8999462014736228,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.814 (sim=0.71, imp=0.90, conf=0.90)"
+      },
+      {
+        "memory_id": "2b11fddd56a5",
+        "content_preview": "Q: What is Gemini 3.0?\n\nA: Based on available information: Gemini 3.0 would be the next generation with enhanced reasoning capabilities....\n\n[Interaction ID: 2b11fddd56a5]\n[Timestamp: 2025-12-28T00:11:11.371012]\n[Memories Used: 13]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.8363299369812012,
+        "importance_score": 0.7000000000000001,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.808 (sim=0.84, imp=0.70, conf=0.80)"
+      },
+      {
+        "memory_id": "4a2e1a4b592f",
+        "content_preview": "Q: Tell me about Gemini 3.0\n\nA: Based on available information: [Web Search Result - 2025-12-28 00:11]\nQuery: What is Gemini 3.0?\nTitle: Scarlet e-mail wordt Proximus? | Proximus Forum\nContent: Dec 20, 2024 \u00b7 Nu gaat Scarlet e-mail onder de vleugels van Proximus. ...\n\n[Interaction ID: 4a2e1a4b592f]\n",
+        "memory_type": "synaptic",
+        "similarity_score": 0.7759184837341309,
+        "importance_score": 0.65,
+        "confidence_score": 0.7999999999999999,
+        "contribution_reason": "Composite score: 0.763 (sim=0.78, imp=0.65, conf=0.80)"
+      },
+      {
+        "memory_id": "web_5b7d5440",
+        "content_preview": "Meet Gemini, Google\u2019s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_edad8a0e",
+        "content_preview": "Meet Gemini, Google's AI assistant. Get help with writing, planning, brainstorming and more. Experience the power of generative AI.",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      },
+      {
+        "memory_id": "web_d691a4a3",
+        "content_preview": "Voici Gemini, l'assistant IA de Google. Faites-vous aider pour r\u00e9diger, planifier, trouver des id\u00e9es et plus encore. D\u00e9couvrez la puissance de l'IA g\u00e9n\u00e9rative.",
+        "memory_type": "web",
+        "similarity_score": 0.95,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Current web information from DuckDuckGo"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 466,
+        "completion_tokens": 38,
+        "total_tokens": 42
+      },
+      "contexts_used": 13,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:12:02.069504",
+    "interaction_id": "21d36b24d4f2"
+  },
+  {
+    "query": "What is today's news?",
+    "answer": "Here's what I found: [Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.\nSource: https://astrotalk.com/horosco...",
+    "memory_influences": [
+      {
+        "memory_id": "web_20251227235649_1",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow's Horoscope: Real-Time Predictions for Your Sign\nContent: Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.\nSource:",
+        "memory_type": "vector",
+        "similarity_score": 0.42564576864242554,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.426"
+      },
+      {
+        "memory_id": "web_20251227235649_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.\nSource: https://astrotalk.com/horosco",
+        "memory_type": "vector",
+        "similarity_score": 0.41676443815231323,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.417"
+      },
+      {
+        "memory_id": "web_20251228001115_1",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What will happen tomorrow?\nTitle: Tomorrow's Horoscope: Real-Time Predictions for Your Sign\nContent: Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.",
+        "memory_type": "vector",
+        "similarity_score": 0.41655051708221436,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.417"
+      },
+      {
+        "memory_id": "web_20251227235649_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope - Astrology Predictions For Sunday ... - AstroSage\nContent: \"Tomorrow Horoscope\" helps you to assess the nature of events happening tomorrow, today itself. One of the major advantages is that you become aware ",
+        "memory_type": "vector",
+        "similarity_score": 0.4144930839538574,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.414"
+      },
+      {
+        "memory_id": "web_20251228001115_2",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions ... - Astrotalk\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.\nURL: https://",
+        "memory_type": "vector",
+        "similarity_score": 0.40826621651649475,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.408"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.1951148360967636,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.598 (sim=0.20, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5b771410cf82",
+        "content_preview": "Q: What is Gemini 3.0?\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 5b771410cf82]\n[Timestamp: 2025-12-27T23:56:47.027196]\n[Mem",
+        "memory_type": "synaptic",
+        "similarity_score": 0.17181341350078583,
+        "importance_score": 0.9999420631418058,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.576 (sim=0.17, imp=1.00, conf=0.90)"
+      },
+      {
+        "memory_id": "82c398b3a84e",
+        "content_preview": "Q: Tell me about Gemini 3.0\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 82c398b3a84e]\n[Timestamp: 2025-12-27T23:56:48.383146]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.16502882540225983,
+        "importance_score": 0.9499462014736229,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.557 (sim=0.17, imp=0.95, conf=0.90)"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.10595521330833435,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.553 (sim=0.11, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.0782051756978035,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.539 (sim=0.08, imp=1.00, conf=1.00)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 401,
+        "completion_tokens": 38,
+        "total_tokens": 42
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:12:02.948475",
+    "interaction_id": "ebb6f244e6b0"
+  },
+  {
+    "query": "Hello, how are you?",
+    "answer": "Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.",
+    "memory_influences": [
+      {
+        "memory_id": "doc_20251227233326_0",
+        "content_preview": "hi ,how are you",
+        "memory_type": "vector",
+        "similarity_score": 0.8926230669021606,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.893"
+      },
+      {
+        "memory_id": "web_20251228001115_2",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions ... - Astrotalk\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.\nURL: https://",
+        "memory_type": "vector",
+        "similarity_score": 0.19257411360740662,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.193"
+      },
+      {
+        "memory_id": "web_20251228001115_1",
+        "content_preview": "[Web Search Result - 2025-12-28 00:11]\nQuery: What will happen tomorrow?\nTitle: Tomorrow's Horoscope: Real-Time Predictions for Your Sign\nContent: Discover tomorrow's horoscope, crafted in real time by our expert astrologer using NASA data. Get accurate, daily predictions specifically for your sign.",
+        "memory_type": "vector",
+        "similarity_score": 0.18410393595695496,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.184"
+      },
+      {
+        "memory_id": "web_20251227235649_2",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope Predictions, Tomorrow's Free Predictions\nContent: Tomorrow Horoscope Predictions - read here tomorrow's horoscope predictions today at Astrotalk online astrology platform.\nSource: https://astrotalk.com/horosco",
+        "memory_type": "vector",
+        "similarity_score": 0.16771754622459412,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.168"
+      },
+      {
+        "memory_id": "web_20251227235649_0",
+        "content_preview": "[Web Information - 2025-12-27]\nQuery: What will happen tomorrow?\nTitle: Tomorrow Horoscope - Astrology Predictions For Sunday ... - AstroSage\nContent: \"Tomorrow Horoscope\" helps you to assess the nature of events happening tomorrow, today itself. One of the major advantages is that you become aware ",
+        "memory_type": "vector",
+        "similarity_score": 0.1650974452495575,
+        "importance_score": null,
+        "confidence_score": null,
+        "contribution_reason": "Semantic similarity: 0.165"
+      },
+      {
+        "memory_id": "fe02dec18c0b",
+        "content_preview": "Q: What is machine learning?\n\nA: [Using 9 context items] Hello! I'm doing well, thank you for asking. I'm here to help you with any questions or tasks you have.\n\n[Interaction ID: fe02dec18c0b]\n[Timestamp: 2025-12-27T23:55:51.595546]\n[Memories Used: 9]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.2009539008140564,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.600 (sim=0.20, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "5724a97ef061",
+        "content_preview": "Q: Tell me about geography.\n\nA: [Using 11 context items] [Mock Response to: Tell me about geography....]\n\n[Interaction ID: 5724a97ef061]\n[Timestamp: 2025-12-27T23:55:51.351349]\n[Memories Used: 11]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.19423140585422516,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.597 (sim=0.19, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "67b5943a6e2e",
+        "content_preview": "Q: tell me what is gemini 3.0\n\nA: [Mock Response to: tell me what is gemini 3.0...]\n\n[Interaction ID: 67b5943a6e2e]\n[Timestamp: 2025-12-27T23:26:00.291177]\n[Memories Used: 0]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.17523697018623352,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.588 (sim=0.18, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "ab11ecc87914",
+        "content_preview": "Q: What is the capital of France?\n\nA: [Using 7 context items] [Mock Response to: What is the capital of France?...]\n\n[Interaction ID: ab11ecc87914]\n[Timestamp: 2025-12-27T23:55:49.862826]\n[Memories Used: 7]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.17152830958366394,
+        "importance_score": 1.0,
+        "confidence_score": 1.0,
+        "contribution_reason": "Composite score: 0.586 (sim=0.17, imp=1.00, conf=1.00)"
+      },
+      {
+        "memory_id": "82c398b3a84e",
+        "content_preview": "Q: Tell me about Gemini 3.0\n\nA: [Using 10 context items] Gemini typically refers to Google's AI model family. Gemini 3.0 would be an advanced version with improved capabilities in reasoning, coding, and multimodal understanding.\n\n[Interaction ID: 82c398b3a84e]\n[Timestamp: 2025-12-27T23:56:48.383146]",
+        "memory_type": "synaptic",
+        "similarity_score": 0.13127876818180084,
+        "importance_score": 0.9999462014736229,
+        "confidence_score": 0.8999999999999999,
+        "contribution_reason": "Composite score: 0.556 (sim=0.13, imp=1.00, conf=0.90)"
+      }
+    ],
+    "memory_enabled": true,
+    "response_metadata": {
+      "model": "mock-model",
+      "token_usage": {
+        "prompt_tokens": 346,
+        "completion_tokens": 20,
+        "total_tokens": 24
+      },
+      "contexts_used": 10,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-12-28T00:12:03.588694",
+    "interaction_id": "48615aad65a8"
+  }
+]
